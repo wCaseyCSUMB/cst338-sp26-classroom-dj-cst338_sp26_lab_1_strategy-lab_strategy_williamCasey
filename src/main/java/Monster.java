@@ -6,7 +6,7 @@ public abstract class Monster {
     private Integer maxHP;
     private HashMap<String, Integer> items;
 
-    public Monster(Integer MaxHP, Integer xp, HashMap<String, Integer> items, Integer hp) {
+    public Monster(Integer MaxHP, Integer xp, HashMap<String, Integer> items) {
         this.maxHP = maxHP;
         hp = this.maxHP;
         this.xp = xp;
